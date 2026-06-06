@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Neumorphism Navigation Bar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">Júlia</div>
+ 
+    <!-- Checkbox hack para toggle sem JS -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+ 
+    <!-- Botão hamburguer (mobile) -->
+    <label for="menu-toggle" class="hamburger" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+ 
+    <!-- Links de navegação -->
+    <ul class="nav-links">
+      <!-- Botão fechar (mobile) -->
+      <label for="menu-toggle" class="close-btn" aria-label="Fechar menu">&#x2715;</label>
+ 
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="#">Feedback</a></li>
+    </ul>
+ 
+    <!-- Overlay escuro ao abrir menu mobile -->
+    <label for="menu-toggle" class="overlay"></label>
+  </nav>
+ 
+  <!-- CONTEÚDO DA PÁGINA -->
+  <main class="hero">
+    <h1>Responsive Neumorphism Navigation Bar<br />Using HTML and CSS Only</h1>
+  </main>
+ 
+</body>
+</html>
